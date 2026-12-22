@@ -2338,48 +2338,6 @@
     "district": 33
   },
   {
-    "id": "G000585",
-    "slug": "jimmy-gomez",
-    "firstName": "Jimmy",
-    "lastName": "Gomez",
-    "fullName": "Jimmy Gomez",
-    "party": "D",
-    "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000585.jpg",
-    "state": "CA",
-    "fipsCode": "0634",
-    "stance": "publicly-supports",
-    "stanceSummary": "Rep. Jimmy Gomez has stated that 'impeachment is always on the table' in recent coverage, and is among the over 85 House Democrats pushing to impeach Trump or invoke the 25th Amendment in response to Trump's extreme Iran war rhetoric.",
-    "stanceSources": [
-      {
-        "title": "Oversight Cmte. Democrat Rep. Jimmy Gomez: Impeachment is...",
-        "url": "https://www.ms.now/11th-hour/watch/oversight-cmte-democrat-rep-jimmy-gomez-impeachment-is-always-on-the-table-1502786115601",
-        "date": ""
-      },
-      {
-        "title": "Iran War Isn't The Only Crisis Trump Is Facing Right Now... - News18",
-        "url": "https://www.news18.com/explainers/iran-war-isnt-the-only-crisis-trump-is-facing-right-now-the-25th-amendment-storm-explained-ws-l-10020440.html",
-        "date": ""
-      }
-    ],
-    "stanceUpdatedAt": "2026-04-09",
-    "phone": "202-225-6235",
-    "email": null,
-    "website": "https://gomez.house.gov",
-    "officeAddress": "506 Cannon House Office Building Washington DC 20515-0534",
-    "districtOffices": [
-      {
-        "city": "Los Angeles",
-        "address": "350 S. Bixel St., #120, Los Angeles, CA 90017",
-        "phone": "213-481-1425"
-      }
-    ],
-    "twitter": "RepJimmyGomez",
-    "facebook": "RepJimmyGomez",
-    "termStart": "2025-01-03",
-    "termEnd": "2027-01-03",
-    "district": 34
-  },
-  {
     "id": "T000474",
     "slug": "norma-j-torres",
     "firstName": "Norma",
@@ -3253,53 +3211,6 @@
     "termStart": "2025-01-03",
     "termEnd": "2027-01-03",
     "district": 3
-  },
-  {
-    "id": "B000825",
-    "slug": "lauren-boebert",
-    "firstName": "Lauren",
-    "lastName": "Boebert",
-    "fullName": "Lauren Boebert",
-    "party": "R",
-    "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000825.jpg",
-    "state": "CO",
-    "fipsCode": "0804",
-    "stance": "publicly-opposes",
-    "stanceSummary": "Rep. Lauren Boebert publicly stated she would vote against impeaching President Donald Trump, calling it 'bullcrap' during House floor proceedings on Wednesday.",
-    "stanceSources": [
-      {
-        "title": "'Bullcrap': Colorado Rep.LaurenBoebertSays She'll Vote... - Yo...",
-        "url": "https://www.youtube.com/watch?v=zwQZpnhv4y4",
-        "date": ""
-      },
-      {
-        "title": "'I Call Bullcrap': Colorado Rep.LaurenBoebertSays She'll Vote....",
-        "url": "https://www.cbsnews.com/colorado/news/bullcrap-colorado-rep-lauren-boebert-speaks-against-impeachment-president-donald-trump/",
-        "date": ""
-      }
-    ],
-    "stanceUpdatedAt": "2026-04-09",
-    "phone": "202-225-4761",
-    "email": null,
-    "website": "https://boebert.house.gov",
-    "officeAddress": "1713 Longworth House Office Building Washington DC 20515-0604",
-    "districtOffices": [
-      {
-        "city": "Castle Rock",
-        "address": "900 Castleton Rd., Suite 112, Castle Rock, CO 80109",
-        "phone": "720-639-9165"
-      },
-      {
-        "city": "Eaton",
-        "address": "271 South Elm Ave., Suite 1A, Eaton, CO 80615",
-        "phone": "970-702-2136"
-      }
-    ],
-    "twitter": "RepBoebert",
-    "facebook": "RepBoebert",
-    "termStart": "2025-01-03",
-    "termEnd": "2027-01-03",
-    "district": 4
   },
   {
     "id": "C001137",
